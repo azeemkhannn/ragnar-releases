@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ragnar: save videos and music on Android</title>
+  <meta name="description" content="Ragnar is a free Android app: share a link from YouTube, TikTok, Instagram and more, pick a quality, and save the video or MP3 to your phone.">
+  <meta property="og:title" content="Ragnar for Android">
+  <meta property="og:description" content="Share a link, pick a quality, save the video or MP3.">
+  <meta property="og:image" content="assets/icon.png">
+  <link rel="icon" href="assets/favicon.png">
+  <style>
+    :root {
+      --bg: #0f1115; --surface: #181b22; --raised: #20242d; --border: #2a2f3a;
+      --text: #f3f4f6; --muted: #9ca3af; --faint: #6b7280; --accent: #f59e0b; --on-accent: #111318;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 32px; }
+    .hero { text-align: center; }
+    .hero img { width: 112px; height: 112px; border-radius: 26px; }
+    h1 { font-size: 44px; margin: 16px 0 4px; letter-spacing: -0.5px; }
+    .tagline { color: var(--muted); font-size: 19px; margin: 0 auto 28px; max-width: 520px; }
+    .download {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--accent); color: var(--on-accent); text-decoration: none;
+      font-weight: 800; font-size: 18px; padding: 16px 28px; border-radius: 14px;
+    }
+    .download:hover { filter: brightness(1.08); }
+    .download svg { width: 22px; height: 22px; }
+    .meta { color: var(--faint); font-size: 14px; margin-top: 12px; }
+    .meta a { color: var(--muted); }
+    section { margin-top: 56px; }
+    h2 { font-size: 22px; margin: 0 0 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .card h3 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    ol { padding-left: 22px; color: var(--muted); }
+    ol li { margin-bottom: 8px; }
+    ol b { color: var(--text); }
+    .note { color: var(--faint); font-size: 14px; }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 56px; padding-top: 20px;
+      color: var(--faint); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 20px;
+    }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <img src="assets/icon.png" alt="Ragnar icon">
+      <h1>Ragnar</h1>
+      <p class="tagline">Save videos and music on your Android phone. Share a link, pick a quality, done.</p>
+      <a class="download" id="download" href="https://github.com/azeemkhannn/ragnar-releases/releases/latest">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+        <span id="download-text">Download for Android</span>
+      </a>
+      <p class="meta" id="meta">Free · Android 7.0 or newer · <a href="https://github.com/azeemkhannn/ragnar-releases/releases">All versions</a></p>
+    </div>
+
+    <section>
+      <h2>What it does</h2>
+      <div class="grid">
+        <div class="card"><h3>Share to Ragnar</h3><p>In YouTube, TikTok, Instagram and most other apps, tap Share and pick Ragnar. Or paste a link.</p></div>
+        <div class="card"><h3>Pick the quality</h3><p>From 144p up to the best the site offers, with sound. Or save just the audio as MP3.</p></div>
+        <div class="card"><h3>Downloads in the background</h3><p>Leave the app; a notification shows progress. Pause, resume, and it picks up after a lost connection.</p></div>
+        <div class="card"><h3>Saved where you look</h3><p>Videos go to Movies/Video and music to Music/Ragnar, so they show up in your Gallery and music apps.</p></div>
+        <div class="card"><h3>Keeps working</h3><p>Sites change often. Ragnar updates its download engine by itself, so links keep working.</p></div>
+        <div class="card"><h3>No account</h3><p>No sign-up and no analytics. Free, supported by ads.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to install</h2>
+      <ol>
+        <li>Tap <b>Download for Android</b> above on your phone.</li>
+        <li>Open the downloaded file. If Android asks, <b>allow installing apps</b> from your browser.</li>
+        <li>Tap <b>Install</b>. Updates later install the same way and keep your downloads; Ragnar tells you when one is out.</li>
+      </ol>
+      <p class="note">Ragnar isn't on Google Play. Only download content you have the right to download.</p>
+    </section>
+
+    <footer>
+      <span>© 2026 Azee studio</span>
+      <a href="https://github.com/azeemkhannn/ragnar-releases/blob/main/PRIVACY.md">Privacy policy</a>
+      <a href="https://github.com/azeemkhannn/ragnar-releases/issues">Help &amp; feedback</a>
+      <a href="https://github.com/azeemkhannn/ragnar-releases#open-source-software-in-ragnar">Open-source licenses</a>
+    </footer>
+  </main>
+
+  <script>
+    // Point the button straight at the newest phone APK (arm64), with its version and size.
+    fetch('https://api.github.com/repos/azeemkhannn/ragnar-releases/releases/latest')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (rel) {
+        if (!rel) {
+          document.getElementById('download-text').textContent = 'Coming soon';
+          return;
+        }
+        var apk = (rel.assets || []).filter(function (a) { return /arm64-v8a\.apk$/.test(a.name); })[0];
+        if (!apk) return;
+        document.getElementById('download').href = apk.browser_download_url;
+        var mb = Math.round(apk.size / 1048576);
+        var v = String(rel.tag_name).replace(/^v/i, '');
+        document.getElementById('download-text').textContent = 'Download for Android';
+        document.getElementById('meta').innerHTML =
+          'Version ' + v + ' · ' + mb + ' MB · Android 7.0 or newer · ' +
+          '<a href="https://github.com/azeemkhannn/ragnar-releases/releases">All versions</a>';
+      })
+      .catch(function () {});
+  </script>
+</body>
+</html>
