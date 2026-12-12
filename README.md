@@ -31,14 +31,3 @@ Read the **[privacy policy](PRIVACY.md)**.
 Found a problem or a link that doesn't work? [Open an issue](../../issues).
 
 Only download content you have the right to download.
-
-## Open-source software in Ragnar
-
-| Part | License | |
-|------|---------|--|
-| yt-dlp (download engine) | Unlicense | [licenses/yt-dlp-LICENSE.txt](licenses/yt-dlp-LICENSE.txt) |
-| yt-dlp-ejs | Unlicense | [licenses/yt-dlp-ejs-LICENSE.txt](licenses/yt-dlp-ejs-LICENSE.txt) |
-| LAME 3.100 (MP3 encoder, unmodified, as a separate library `libmp3lame.so`) | LGPL 2.0 or later | [licenses/lame-COPYING.txt](licenses/lame-COPYING.txt) · source: https://sourceforge.net/projects/lame/files/lame/3.100/ |
-| Python 3.13 (via Chaquopy) | PSF License | https://docs.python.org/3/license.html |
-| Chaquopy | MIT | https://github.com/chaquo/chaquopy/blob/master/LICENSE.txt |
-| React Native, Expo | MIT | https://github.com/facebook/react-native · https://github.com/expo/expo |
