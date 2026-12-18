@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ragnar: save videos and music on Android</title>
-  <meta name="description" content="Ragnar is a free Android app: share a link from YouTube, TikTok, Instagram and more, pick a quality, and save the video or MP3 to your phone.">
+  <meta name="description" content="Ragnar is a free Android app with a built-in browser: open YouTube, TikTok, Instagram and more, tap Download, and save the video, MP3 or file to your phone.">
   <meta property="og:title" content="Ragnar for Android">
   <meta property="og:description" content="Share a link, pick a quality, save the video or MP3.">
   <meta property="og:image" content="assets/icon.png">
@@ -43,6 +43,10 @@
     ol li { margin-bottom: 8px; }
     ol b { color: var(--text); }
     .note { color: var(--faint); font-size: 14px; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
+    .shot { flex: 0 0 200px; margin: 0; scroll-snap-align: start; }
+    .shot img { width: 200px; border-radius: 18px; border: 1px solid var(--border); display: block; }
+    .shot figcaption { color: var(--muted); font-size: 13px; text-align: center; margin-top: 8px; }
     footer {
       border-top: 1px solid var(--border); margin-top: 56px; padding-top: 20px;
       color: var(--faint); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 20px;
@@ -55,7 +59,7 @@
     <div class="hero">
       <img src="assets/icon.png" alt="Ragnar icon">
       <h1>Ragnar</h1>
-      <p class="tagline">Save videos and music on your Android phone. Share a link, pick a quality, done.</p>
+      <p class="tagline">Save videos, music and files on your Android phone. Browse, share or paste a link, pick a quality, done.</p>
       <a class="download" id="download" href="https://github.com/azeemkhannn/ragnar-releases/releases/latest">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
         <span id="download-text">Download for Android</span>
@@ -64,13 +68,26 @@
     </div>
 
     <section>
+      <h2>Screenshots</h2>
+      <div class="shots">
+        <figure class="shot"><img src="assets/screenshots/browser.png" alt="Browser tab with site shortcuts" loading="lazy"><figcaption>Browse your favourite sites</figcaption></figure>
+        <figure class="shot"><img src="assets/screenshots/download-button.png" alt="Download button on a video page" loading="lazy"><figcaption>Tap Download on any video</figcaption></figure>
+        <figure class="shot"><img src="assets/screenshots/qualities.png" alt="Quality list with sizes" loading="lazy"><figcaption>Pick the quality or MP3</figcaption></figure>
+        <figure class="shot"><img src="assets/screenshots/downloads.png" alt="Downloads page" loading="lazy"><figcaption>Fast downloads, sorted in folders</figcaption></figure>
+        <figure class="shot"><img src="assets/screenshots/paste-link.png" alt="Paste Link tab" loading="lazy"><figcaption>Or paste a link</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
       <h2>What it does</h2>
       <div class="grid">
+        <div class="card"><h3>Browser built in</h3><p>Open YouTube, Instagram, TikTok and other sites inside Ragnar, find a video and tap Download. Sign in to save private videos you can watch.</p></div>
         <div class="card"><h3>Share to Ragnar</h3><p>In YouTube, TikTok, Instagram and most other apps, tap Share and pick Ragnar. Or paste a link.</p></div>
         <div class="card"><h3>Pick the quality</h3><p>From 144p up to the best the site offers, with sound. Or save just the audio as MP3.</p></div>
         <div class="card"><h3>Downloads in the background</h3><p>Leave the app; a notification shows progress. Pause, resume, and it picks up after a lost connection.</p></div>
-        <div class="card"><h3>Saved where you look</h3><p>Videos go to Movies/Video and music to Music/Ragnar, so they show up in your Gallery and music apps.</p></div>
-        <div class="card"><h3>Keeps working</h3><p>Sites change often. Ragnar updates its download engine by itself, so links keep working.</p></div>
+        <div class="card"><h3>Any file, fast</h3><p>APK, ZIP, PDF and other file links download with up to 16 connections and resume after a lost connection.</p></div>
+        <div class="card"><h3>Sorted for you</h3><p>Everything goes to Download/Ragnar, in Videos, Music, Pictures, APK and more, and shows up in your Gallery and music apps.</p></div>
+        <div class="card"><h3>Keeps working</h3><p>Sites change often. Ragnar updates its download engine and itself, so links keep working.</p></div>
         <div class="card"><h3>No account</h3><p>No sign-up and no analytics. Free, supported by ads.</p></div>
       </div>
     </section>
@@ -80,7 +97,7 @@
       <ol>
         <li>Tap <b>Download for Android</b> above on your phone.</li>
         <li>Open the downloaded file. If Android asks, <b>allow installing apps</b> from your browser.</li>
-        <li>Tap <b>Install</b>. Updates later install the same way and keep your downloads; Ragnar tells you when one is out.</li>
+        <li>Tap <b>Install</b>. After that, Ragnar downloads its own updates and asks you to tap <b>Update</b>; your downloads are kept.</li>
       </ol>
       <p class="note">Ragnar isn't on Google Play. Only download content you have the right to download.</p>
     </section>
